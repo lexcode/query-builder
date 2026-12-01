@@ -1,0 +1,59 @@
+.qb-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 38px;
+  padding: 8px 14px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease;
+}
+
+.qb-button:focus-visible {
+  outline: 2px solid var(--qb-accent);
+  outline-offset: 2px;
+}
+
+.qb-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.qb-button--primary {
+  background: var(--qb-accent);
+  color: var(--qb-on-accent);
+}
+
+.qb-button--primary:hover:not(:disabled) {
+  background: var(--qb-accent-strong);
+}
+
+.qb-button--secondary {
+  border-color: var(--qb-border-strong);
+  background: var(--qb-surface);
+  color: var(--qb-text);
+}
+
+.qb-button--secondary:hover {
+  border-color: var(--qb-text-muted);
+}
+
+.qb-button--ghost {
+  background: transparent;
+  color: var(--qb-text-muted);
+}
+
+.qb-button--ghost:hover:not(:disabled) {
+  background: var(--qb-surface-muted);
+  color: var(--qb-text);
+}

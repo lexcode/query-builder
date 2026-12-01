@@ -1,0 +1,57 @@
+.qb-label {
+  display: block;
+  height: 1.25em;
+  margin-bottom: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.25;
+  color: var(--qb-text-muted);
+}
+
+.qb-error {
+  margin: 6px 0 0;
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--qb-danger);
+}
+
+.qb-input,
+.qb-select {
+  width: 100%;
+  min-height: 38px;
+  padding: 7px 10px;
+  border: 1px solid var(--qb-border-strong);
+  border-radius: 6px;
+  background: var(--qb-surface);
+  color: var(--qb-text);
+  font: inherit;
+  font-size: 0.9rem;
+  transition:
+    border-color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+.qb-input::placeholder {
+  color: var(--qb-text-muted);
+  opacity: 0.75;
+}
+
+.qb-input:focus-visible,
+.qb-select:focus-visible {
+  outline: none;
+  border-color: var(--qb-accent);
+  box-shadow: 0 0 0 3px var(--qb-focus-ring);
+}
+
+.qb-input[aria-invalid="true"],
+.qb-select[aria-invalid="true"] {
+  border-color: var(--qb-danger);
+  background: var(--qb-danger-soft);
+}
+
+.qb-input:disabled,
+.qb-select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

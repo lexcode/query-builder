@@ -1,0 +1,41 @@
+.qb-rule {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.12fr) minmax(0, 0.92fr) minmax(0, 1.4fr) auto;
+  gap: 10px;
+  align-items: start;
+}
+
+.qb-rule__control {
+  min-width: 0;
+}
+
+.qb-rule__remove {
+  margin-top: 23px;
+}
+
+@media (max-width: 720px) {
+  .qb-rule {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .qb-rule__control--value {
+    grid-column: 1 / -1;
+  }
+
+  .qb-rule__remove {
+    grid-column: 2;
+    justify-self: end;
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 460px) {
+  .qb-rule {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .qb-rule__remove {
+    grid-column: 1;
+  }
+}

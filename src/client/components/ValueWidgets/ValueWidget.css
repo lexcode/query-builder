@@ -1,0 +1,5 @@
+.money-widget {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(5.5rem, auto);
+  gap: 8px;
+}
