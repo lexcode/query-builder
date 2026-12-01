@@ -36,9 +36,9 @@ export const RuleRow = memo(function RuleRow({ rule, index, children }: RuleRowP
 });
 
 export function RuleFieldControl() {
-  const { rule, index } = useRule();
+  const { rule } = useRule();
   const { setField } = useTreeActions();
-  console.log(index, 'value render')
+
   return (
     <Field id={`${rule.id}-field`} className="qb-rule__control">
       <FieldLabel>Field name</FieldLabel>
